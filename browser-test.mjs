@@ -23,9 +23,8 @@ for(const width of [1440,390]){
  assert((await modal.locator('h3').textContent()).includes('Health'));
  assert.equal(await page.evaluate(()=>document.documentElement.scrollHeight),before.height,'Modal must not lengthen page');
  const box=await modal.boundingBox();assert(box.height<=900&&box.width<=width,'Modal fits viewport');
- await modal.locator('[data-image]').click();await page.locator('#image-dialog').waitFor({state:'visible'});
- await page.keyboard.press('Escape');await page.locator('#image-dialog').waitFor({state:'hidden'});
- assert.equal(await modal.isVisible(),true,'Image closes back to case study');
+ assert.equal(await page.locator('#work img, #project-dialog img, #image-dialog').count(),0,'Project screenshots are absent');
+ assert((await modal.locator('.project-contribution').textContent()).trim(),'Project contribution is visible');
  await page.keyboard.press('Escape');await modal.waitFor({state:'hidden'});
  assert.equal(await modal.isVisible(),false);
  const afterY=await page.evaluate(()=>scrollY);assert(Math.abs(afterY-before.y)<=1,`Scroll restored: before=${before.y} after=${afterY}`);
@@ -35,8 +34,8 @@ for(const width of [1440,390]){
  await modal.locator('.close-dialog').click();await page.waitForTimeout(250);
  assert.equal(await modal.isVisible(),false);
  await page.locator('.project-row').nth(3).click();await modal.waitFor({state:'visible'});
- await modal.locator('img').evaluate(img=>img.decode());
- assert.equal(await modal.locator('img').evaluate(img=>img.naturalWidth>0),true,'Real project image loads');
+ assert((await modal.locator('h3').textContent()).includes('Workshop'));
+ await page.locator('.intro-note img').evaluate(img=>img.decode());
  await page.keyboard.press('Escape');await page.waitForTimeout(250);
  await page.emulateMedia({reducedMotion:'reduce'});
  await page.locator('.project-row').first().click();await modal.waitFor({state:'visible'});
@@ -60,7 +59,7 @@ for(const width of [1440,390]){
  assert.equal(await form.locator('[name=message]').inputValue(),'Do not discard on failure.');
  assert.equal(await form.locator('button[type=submit]').isEnabled(),true,'Can retry after failure');
  assert.deepEqual(errors,[],'No browser errors');
- console.log('PASS browser '+width+'px: project overlays, nested image, scroll/focus, SVG, assets, reduced motion, no JS errors');
+ console.log('PASS browser '+width+'px: project overlays, screenshot removal, scroll/focus, profile photo, reduced motion, and no JS errors');
  await page.close();
 }
 }finally{await browser.close();server.close();}
