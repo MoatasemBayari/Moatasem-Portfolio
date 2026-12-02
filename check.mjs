@@ -10,3 +10,7 @@ assert(html.includes('mailto:mo3tasembayariwork@gmail.com'));
 assert(!html.includes('href="#" class="text-link"'));
 assert(readFileSync('styles.css','utf8').includes('prefers-reduced-motion'));
 console.log('PASS: section anchors, local links, profile image path, contact details, reduced motion');
+const resume = readFileSync('resume.html', 'utf8');
+assert(resume.includes('href="./Moatasem_Bayari.pdf" download="Moatasem_Bayari.pdf"'));
+assert.equal(readFileSync('Moatasem_Bayari.pdf').subarray(0, 5).toString(), '%PDF-');
+console.log('PASS: CV page has a download link to the original PDF');

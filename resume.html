@@ -1,6 +1,200 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><link rel="icon" type="image/svg+xml" sizes="any" href="https://moatasembayari.github.io/Moatasem-Portfolio/favicon.svg?v=3"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Moatasem Bayari &#8212; CV</title><style>*{box-sizing:border-box}body{font:14px/1.55 Arial,sans-serif;max-width:850px;margin:45px auto;padding:0 30px;color:#252b2e;background:#fff}h1{font-size:32px;margin-bottom:0}h2{font-size:16px;border-bottom:1px solid #bac1c4;padding:12px 0 5px;margin-top:25px}h3{font-size:14px;margin-bottom:3px}p{margin:6px 0}a{color:inherit}button,.back{display:inline-block;padding:10px 15px;border:1px solid #666;background:white;color:#222;font:inherit;margin:0 10px 20px 0;cursor:pointer}li{margin-bottom:5px}@media print{body{margin:0;max-width:none;padding:0;font-size:10pt}button,.back{display:none}h2,h3{break-after:avoid}li{break-inside:avoid}@page{size:A4;margin:17mm}}</style></head><body><a class="back" href="index.html">&#8592; Portfolio</a><button id="print">Print / Save as PDF</button><h1>Moatasem Bayari</h1><p><strong>Oracle APEX Developer | PL/SQL &amp; SQL Specialist</strong></p><p>Amman, Jordan &#183; +962 79 871 6432 &#183; <a href="mailto:mo3tasembayariwork@gmail.com">mo3tasembayariwork@gmail.com</a><br><a href="https://www.linkedin.com/in/moatasem-bayari/">linkedin.com/in/moatasem-bayari</a></p>
-<h2>Profile</h2><p>Oracle Application Developer with hands-on experience building and maintaining Oracle APEX applications on Oracle Database 19c for the insurance sector. Skilled in PL/SQL, SQL performance tuning, Interactive Reports/Grids, Dynamic Actions, RESTful web services, and Arabic/English application localization. Experienced across requirements gathering, design, development, testing, and deployment. Oracle-certified APEX Cloud Developer Professional.</p>
-<h2>Technical skills</h2><p><strong>Development:</strong> Oracle APEX, PL/SQL, SQL, HTML, CSS, JavaScript, AJAX, ASP.NET MVC.</p><p><strong>APEX:</strong> Interactive Reports, Interactive Grids, Dynamic Actions, Page Processes, RESTful Web Services, JSON.</p><p><strong>Database:</strong> Oracle Database 19c, database design, SQL/PLSQL performance tuning.</p><p><strong>Platform:</strong> Workflow automation, dashboards, reporting, Arabic/English localization, Oracle Forms &amp; Reports.</p>
-<h2>Professional experience</h2><h3>Oracle Application Developer &#8212; TechnoSys Group</h3><p>Amman, Jordan &#183; Nov 2024 &#8212; Present</p><ul><li>Build and maintain Motor, Health, and Travel Insurance quotation portals in Oracle APEX, using Interactive Reports, Interactive Grids, and Dynamic Actions to automate premium calculation and tax handling.</li><li>Develop policy management, claims, and cancellation-request modules, with backend PL/SQL procedures and RESTful services driving approval workflows.</li><li>Localized a production APEX application into Arabic, fixing corrupted translation data through custom PL/SQL scripting.</li><li>Automated the HR leave-request workflow end to end.</li><li>Gather requirements from underwriting stakeholders and tune SQL/PLSQL across insurance modules.</li></ul>
-<h2>Selected projects</h2><ul><li><strong>Motor, Health and Travel Insurance Quotation Portals:</strong> premium calculation, coverage options and workflow integration.</li><li><strong>Oracle Forms &amp; Reports Source Management:</strong> co-developed structured check-in/check-out to prevent conflicting edits and track file ownership.</li><li><strong>Cancellation Request Workflow:</strong> APEX approval workflows integrated with backend PL/SQL.</li><li><strong>Leave Management:</strong> automated leave and vacation requests and manager approvals.</li><li><strong>IoT Smart Transportation for School Buses &#8212; Graduation Project:</strong> force sensors for student headcount, RFID attendance, MQ3 driver alcohol detection, and a companion app with notifications and Google Maps tracking.</li></ul>
-<h2>Education &amp; certifications</h2><ul><li>B.Sc. Computer Science &#8212; Al-Balqa Applied University, Jordan (2020&#8211;2024).</li><li>Oracle APEX Cloud Developer Professional Exam 1Z0-771 &#8212; Oracle (2025).</li><li>Oracle APEX Developer Professional &#8212; Oracle (2025).</li><li>Full Track to be Oracle APEX Developer &#8212; Udemy (2025).</li><li>Dive into Workflow and Task Definition in Oracle APEX &#8212; Udemy (2025).</li><li>ASP.NET MVC &#8212; The Hope International (2024).</li></ul><h2>Languages</h2><p>Arabic: Native &#183; English: Professional Working Proficiency</p><script>document.querySelector('#print').addEventListener('click',()=>window.print());</script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moatasem Bayari — CV</title>
+  <link rel="icon" type="image/svg+xml" href="https://moatasembayari.github.io/Moatasem-Portfolio/favicon.svg?v=3">
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #222b25;
+      background: #f5f7f4;
+      line-height: 1.65;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    .layout { width: min(100% - 32px, 920px); margin: 32px auto 48px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin-bottom: 16px; }
+    a { color: #2c5636; text-underline-offset: .2em; }
+    a:focus-visible { outline: 2px solid #315c3a; outline-offset: 4px; }
+    .download {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 10px 17px;
+      border-radius: 7px;
+      background: #234b31;
+      color: #fff;
+      font-weight: 650;
+      text-decoration: none;
+    }
+    .download:hover { background: #173722; }
+    .download svg { width: 18px; height: 18px; flex: none; }
+    main {
+      padding: clamp(22px, 5vw, 54px);
+      background: #fff;
+      border: 1px solid #dce4da;
+      border-radius: 16px;
+      box-shadow: 0 12px 35px #263c2910;
+      overflow-wrap: anywhere;
+    }
+    header { padding-bottom: 24px; border-bottom: 2px solid #c5d7c5; }
+    h1, h2, h3, h4, p, ul { margin: 0; }
+    h1 { font-size: clamp(1.85rem, 6vw, 3rem); line-height: 1.08; letter-spacing: -.035em; }
+    .role { margin-top: 10px; font-size: clamp(1rem, 3.5vw, 1.2rem); font-weight: 650; }
+    .contact { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 12px; color: #46544a; font-size: .92rem; }
+    section { margin-top: 28px; }
+    h2 { padding-bottom: 6px; margin-bottom: 10px; border-bottom: 1px solid #dce4da; color: #234b31; font-size: .9rem; letter-spacing: .075em; }
+    h3 { font-size: 1.03rem; line-height: 1.45; }
+    h4 { font-size: 1rem; line-height: 1.45; }
+    ul { padding-inline-start: 1.25rem; }
+    li + li { margin-top: 5px; }
+    li::marker { color: #456b4c; }
+    .job-meta { margin: 3px 0 10px; color: #46544a; }
+    .project-group + .project-group { margin-top: 20px; }
+    .project-group > h3 { margin-bottom: 8px; color: #2c5636; }
+    .project { margin-bottom: 12px; }
+    .project > h4 { margin-bottom: 4px; }
+    @media (max-width: 480px) {
+      .layout { margin-top: 16px; }
+      .contact { flex-direction: column; }
+    }
+    @media print {
+      :root { background: #fff; font-size: 10pt; }
+      .layout { width: auto; margin: 0; }
+      .actions { display: none; }
+      main { padding: 0; border: 0; box-shadow: none; }
+      h2, h3, h4 { break-after: avoid; }
+      .project { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="layout">
+    <nav class="actions" aria-label="CV actions">
+      <a href="./">← Back to portfolio</a>
+      <a class="download" href="./Moatasem_Bayari.pdf" download="Moatasem_Bayari.pdf">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 15v4a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4"/></svg>
+        Download CV (PDF)
+      </a>
+    </nav>
+    <main>
+      <header>
+        <h1>MOATASEM BAYARI</h1>
+        <p class="role">Oracle APEX Developer | PL/SQL &amp; SQL Specialist</p>
+        <p class="contact">
+          <span>Amman, Jordan</span>
+          <a href="tel:+962798716432">+962 79 871 6432</a>
+          <a href="mailto:mo3tasembayariwork@gmail.com">mo3tasembayariwork@gmail.com</a>
+          <a href="https://www.linkedin.com/in/moatasem-bayari/">linkedin.com/in/moatasem-bayari</a>
+        </p>
+      </header>
+      <section aria-labelledby="profile">
+        <h2 id="profile">PROFILE</h2>
+        <p>Oracle Application Developer with 2 years of hands-on experience building and maintaining Oracle APEX (24.2) applications on Oracle Database 19c for the insurance sector. Skilled in PL/SQL, SQL performance tuning, Interactive Reports/Grids, Dynamic Actions, RESTful web services, and Arabic/English application localization. Experienced across the full SDLC — requirements gathering, design, development, testing, and deployment — digitizing manual insurance processes into reliable, user-friendly web applications. Oracle-certified APEX Cloud Developer Professional.</p>
+      </section>
+      <section aria-labelledby="technical-skills">
+        <h2 id="technical-skills">TECHNICAL SKILLS</h2>
+        <ul>
+          <li>Development: Oracle APEX 24.2, PL/SQL, SQL, HTML, CSS, JavaScript, AJAX, ASP.NET MVC</li>
+          <li>APEX Components: Interactive Reports, Interactive Grids, Dynamic Actions, Page Processes, RESTful Web Services, JSON</li>
+          <li>Database: Oracle Database 19c, database design, SQL/PL/SQL performance tuning and optimization</li>
+          <li>Domain: Insurance systems (Motor, Health, Travel) — policy, quotation, claims, and cancellation workflows</li>
+          <li>Platform: Workflow &amp; task automation, dashboards and reporting, application localization (Arabic/English), APEXIR message translation, Oracle Forms &amp; Reports</li>
+          <li>Process: Full SDLC, requirements gathering, business process digitization</li>
+        </ul>
+      </section>
+      <section aria-labelledby="professional-experience">
+        <h2 id="professional-experience">PROFESSIONAL EXPERIENCE</h2>
+        <h3>Oracle Application Developer | TechnoSys Group</h3>
+        <p class="job-meta">Amman, Jordan | Nov 2024 - Present</p>
+        <ul>
+          <li>Build and maintain the Motor, Health, and Travel Insurance quotation portals in Oracle APEX, using Interactive Reports, Interactive Grids, and Dynamic Actions to automate premium calculation and tax handling.</li>
+          <li>Develop policy management, claims, and cancellation-request modules, with backend PL/SQL procedures and RESTful web services driving the approval workflows.</li>
+          <li>Localized a production APEX application into Arabic, fixing corrupted translation data through custom PL/SQL scripting.</li>
+          <li>Automated the HR leave-request workflow end to end, cutting down the manual approval process for managers.</li>
+          <li>Gather requirements directly from underwriting stakeholders and tune SQL/PL/SQL across insurance modules for faster page loads.</li>
+          <li>Work closely with business and underwriting teams to move paper-based insurance operations onto Oracle APEX.</li>
+        </ul>
+      </section>
+      <section aria-labelledby="projects">
+        <h2 id="projects">PROJECTS</h2>
+        <div class="project-group">
+          <h3>Graduation Project</h3>
+          <div class="project">
+            <h4>IoT Smart Transportation for School Buses</h4>
+            <ul>
+              <li>Designed an IoT safety system using force sensors for student headcount, RFID for attendance, and MQ3 sensors for driver alcohol detection.</li>
+              <li>Built a companion smartphone app with real-time notifications and Google Maps live tracking for parents and school administrators.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="project-group">
+          <h3>TechnoSys Group</h3>
+          <div class="project">
+            <h4>Oracle Forms &amp; Reports Source Management System</h4>
+            <ul>
+              <li>Co-developed a team source-management tool for Oracle Forms and Reports files, enabling structured check-in/check-out to prevent conflicting edits and track file ownership.</li>
+              <li>Improved version control and reduced overwrite errors across the development team when working on shared Forms and Reports objects.</li>
+            </ul>
+          </div>
+          <div class="project">
+            <h4>Motor Insurance Quotation Portal</h4>
+            <ul>
+              <li>Automated the online quotation system in Oracle APEX, handling premium calculation and tax logic.</li>
+            </ul>
+          </div>
+          <div class="project">
+            <h4>Health Insurance Quotation Portal</h4>
+            <ul>
+              <li>Built an online health insurance quotation system covering premium calculation, coverage options, and workflow integration.</li>
+            </ul>
+          </div>
+          <div class="project">
+            <h4>Travel Insurance Quotation Portal</h4>
+            <ul>
+              <li>Delivered an automated travel insurance quotation system enabling fast policy issuance and real-time payment handling.</li>
+            </ul>
+          </div>
+          <div class="project">
+            <h4>Cancellation Request Workflow</h4>
+            <ul>
+              <li>Built an APEX approval workflow for cancellation requests, integrated with backend PL/SQL procedures for automated processing.</li>
+            </ul>
+          </div>
+          <div class="project">
+            <h4>Leave Management System</h4>
+            <ul>
+              <li>Automated the leave and vacation request workflow, streamlining the manager approval process and reducing manual effort.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section aria-labelledby="education-certifications">
+        <h2 id="education-certifications">EDUCATION &amp; CERTIFICATIONS</h2>
+        <ul>
+          <li>B.Sc. Computer Science — Al-Balqa Applied University, Jordan (2020 – 2024)</li>
+          <li>ASP.NET MVC — The Hope International (2024)</li>
+          <li>Full Track to be Oracle APEX Developer — Udemy (2025)</li>
+          <li>Dive into Workflow and Task Definition in Oracle APEX — Udemy (2025)</li>
+          <li>Oracle APEX Cloud Developer Professional Exam 1Z0-771 — Oracle (2025)</li>
+          <li>Oracle APEX Developer Professional — Oracle (2025)</li>
+        </ul>
+      </section>
+      <section aria-labelledby="languages">
+        <h2 id="languages">LANGUAGES</h2>
+        <ul>
+          <li>Arabic: Native</li>
+          <li>English: Professional Working Proficiency</li>
+        </ul>
+      </section>
+      <section aria-labelledby="core-competencies">
+        <h2 id="core-competencies">CORE COMPETENCIES</h2>
+        <p>Problem-Solving • Adaptability • Teamwork • Communication • Working Under Pressure • Time &amp; Priority Management • Continuous Learning</p>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
